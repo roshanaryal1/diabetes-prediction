@@ -18,7 +18,7 @@ instruction from the repository owner overrides both.
 |---|---|
 | Install (Python) | `pip install -r requirements.txt` |
 | Notebooks | Run top to bottom in a clean kernel before committing; clear secrets from outputs |
-| Markdown | `npx -y markdownlint-cli "**/*.md" --ignore node_modules` |
+| Markdown (only the files you changed) | `npx -y markdownlint-cli --disable MD013 -- FILE.md` |
 
 ## Making changes
 
